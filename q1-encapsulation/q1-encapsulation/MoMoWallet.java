@@ -49,10 +49,16 @@ public class MoMoWallet {
 
 
     public boolean withdraw(double amount, String Pin) {
-        if (!this.pin.equals(pin)) {
+   
+        if (!this.pin.equals(Pin)) {
+            System.out.println("PIN does not match");
             return false; 
         }
-        if (amount <= 0 || amount > balance || withdrawnToday + amount > DAILY_LIMIT) {
+        if (amount <= 0 || amount > balance )
+        { 
+            return false;
+        }
+        if( withdrawnToday + amount > DAILY_LIMIT) {
             return false; 
         }
         balance -= amount;

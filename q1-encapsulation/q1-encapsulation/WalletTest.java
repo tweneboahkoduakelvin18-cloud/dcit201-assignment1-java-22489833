@@ -24,6 +24,8 @@ public class WalletTest {
 
         System.out.println("\nWithdrawal with Wrong PIN:");
         System.out.println(wallet1.withdraw(200, "0000"));
+        
+ 
 
         System.out.println("\nSuccessful Withdrawal:");
         System.out.println(wallet1.withdraw(500, "1234"));
@@ -33,7 +35,6 @@ public class WalletTest {
 
         System.out.println("\nWithdrawal Larger Than Balance:");
         System.out.println(wallet2.withdraw(1500, "5678"));
-
         System.out.println("\nWithdrawal Above Daily Limit:");
         System.out.println(wallet1.withdraw(4500, "1234"));
 
